@@ -174,6 +174,8 @@ Join my growing AI list of products and see the bleeding edge!
 
 ### Developer tools
 
+- [SealedIn](https://sealedin.ai/) - Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery.
+
 - [Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer/) - Build applications faster with the ML-powered coding companion.
 - [CodiumAI](https://www.codium.ai/) - With CodiumAI, you get non-trivial tests suggested right inside your IDE, so you stay confident when you push.
 - [co:here](https://cohere.ai/) - Cohere provides access to advanced Large Language Models and NLP tools.
