@@ -158,6 +158,8 @@ Join my growing AI list of products and see the bleeding edge!
 - [genei](https://www.genei.io/) - Summarise academic articles in seconds and save 80% on your research times.
 - [Sourcely](https://www.sourcely.net/) - Academic Citation Finding Tool with AI
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Tutor skill with source-grounded study paths, table-driven permissions and scripted behavior checks; own-material generation needs API keys.
 ### Customer Support
 
 - [Dear AI](https://www.dearai.online) - Supercharge Customer Services and boost sales with AI Chatbot.
