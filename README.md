@@ -55,6 +55,7 @@ Join my growing AI list of products and see the bleeding edge!
 - [Pieces](https://pieces.app/) - AI-enabled productivity tool designed to supercharge developer efficiency,with an on-device copilot that helps capture, enrich, and reuse useful materials, streamline collaboration, and solve complex problems through a contextual understanding of dev workflow
 - [Summary With AI](https://www.summarywithai.com/) - Summarize any long PDF with AI. Comprehensive summaries using information from all pages of a document.
 - [Taskade](https://www.taskade.com/) - Outline tasks, notes, generated structured lists and mind maps with Taskade AI.
+- [Shuka Planet (数卡星球)](https://shukaplanet.com) - Compare AI subscription prices (ChatGPT Plus, Claude, Gemini) across sellers; free JSON API and cost calculator, no signup.
 
 ### Models
 
