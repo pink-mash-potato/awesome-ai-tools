@@ -194,4 +194,6 @@ Join my growing AI list of products and see the bleeding edge!
 - [OpenAI Codex](https://platform.openai.com/docs/guides/code/) - An AI system by OpenAI that translates natural language to code.
 - [Phoenix](https://phoenix.arize.com/) - Open-source tool for ML observability that runs in your notebook environment, by Arize. Monitor and fine-tune LLM, CV, and tabular models.
 
+## Video
+- [LobbyClip](https://www.lobbyclip.com/) - Turns two authorized photos into a short AI duo video (1–15 seconds, 480p/720p MP4); one-time credits from $4.99 and a limited one-use trial.
 Check out my repos on github: [@pink-mash-potato](https://github.com/pink-mash-potato)
