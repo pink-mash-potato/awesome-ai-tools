@@ -77,6 +77,7 @@ Join my growing AI list of products and see the bleeding edge!
 - [Bing Chat](https://www.bing.com/chat) - A conversational AI language model powered by Microsoft Bing.
 - [Character.AI](https://character.ai/) - Character.AI lets you create characters and chat to them.
 - [ChatGPT](https://chat.openai.com/chat) - ChatGPT by OpenAI is a large language model that interacts in a conversational way.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat assistant by Seb AI Inc with free S1/S2/S3 models, premium S4/S4.1, SebImage, API and Seb AI Studio; no sign-up needed.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF.
 - [ChatSonic](https://writesonic.com/chat) - An AI-powered assistant that enables text and image creation.
 - [Claude 3](https://claude.ai/) - Talk to Claude, an AI assistant from Anthropic.
